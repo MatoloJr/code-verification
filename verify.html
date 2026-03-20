@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verification Code System</title>
+    <link rel="stylesheet" href="verify.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Verification Code System</h1>
+
+        <!-- Form for requesting the code -->
+        <form id="verification-form" class="form">
+            <label for="contact">Enter your email or phone number:</label>
+            <input type="text" id="contact" name="contact" placeholder="Email or phone number" required>
+            <button type="button" id="get-code" class="button">Get Code</button>
+            <div id="code-message" class="message"></div>
+        </form>
+
+        <!-- Form for verifying the code -->
+        <form id="verify-code-form" class="form">
+            <label for="verification-code">Enter the code you received:</label>
+            <input type="text" id="verification-code" name="verification-code" placeholder="Verification Code" required>
+            <button type="button" id="verify-code" class="button">Verify Code</button>
+            <div id="verify-message" class="message"></div>
+        </form>
+    </div>
+
+    <script src="verify.js"></script>
+</body>
+
+</html>
